@@ -1,0 +1,17 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data tomato;
+4          input id$ test$ test2$ test3;
+5          infile datalines missover;
+6          datalines;
+11         ;
+NOTE: DATA WORK.TOMATO
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.TOMATO has 4 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+12         quit;

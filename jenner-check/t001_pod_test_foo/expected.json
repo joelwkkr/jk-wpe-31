@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T08:34:03.155465Z",
+  "_captured_run_id": "r_0a8b8f119dcd486dac2928dad7c9af8d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (4 lines)",
+    "NOTE: The data set WORK.TOMATO has 4 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
